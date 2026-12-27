@@ -10,9 +10,18 @@ My DSA journey, one problem at a time.
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/surabhimuddan/LeetCode/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/surabhimuddan/LeetCode/tree/master/0013-roman-to-integer) |
 ## String
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/surabhimuddan/LeetCode/tree/master/0013-roman-to-integer) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/surabhimuddan/LeetCode/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/surabhimuddan/LeetCode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
